@@ -1,5 +1,3 @@
-## ## ## Adding new prompt patterns
-
 If you wish to add other interpreter prompt patterns, so they're recognized
 here's an example (for Chef-Shell). Note that `inf-ruby-first-prompt-pattern` has to be distinct
 from `inf-ruby-prompt-pattern` for history in the chef shell to work properly (the below does achieve).
