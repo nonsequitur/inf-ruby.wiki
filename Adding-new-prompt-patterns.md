@@ -1,6 +1,6 @@
-If you wish to add other interpreter prompt patterns, so they're recognized
-here's an example (for Chef-Shell). Note that `inf-ruby-first-prompt-pattern` has to be distinct
-from `inf-ruby-prompt-pattern` for history in the chef shell to work properly (the below does achieve).
+If you wish to add other interpreter prompt patterns, so they're recognized here's an example (for Chef-Shell). Note that `inf-ruby-first-prompt-pattern` has to be distinct from `inf-ruby-prompt-pattern` for history in the chef shell to work properly (the below does achieve).
+
+Code completion is implemented by evaluating strings in the same process, and if the REPL has already been sent an incomplete expression, completion will both fail to work and mess up said expression.
 
 ```
 (add-hook 'inf-ruby-mode-hook
